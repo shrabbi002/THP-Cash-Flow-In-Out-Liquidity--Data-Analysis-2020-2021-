@@ -1,4 +1,4 @@
-# 📊 THP Cash Flow In/Out & Liquidity Analysis (2020-2021)
+# 📊 THP Cash Flow In/Out & Liquidity Data Analysis (2020-2021)
 
 A comprehensive **Cash Flow & Liquidity Analysis** tool built with Python, analyzing DayBook transaction data from **November 2020 to August 2021**.
 
