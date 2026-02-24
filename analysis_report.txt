@@ -1,0 +1,62 @@
+﻿Loading data...
+  2020: 72 transactions loaded
+  2021: 232 transactions loaded
+  Combined: 304 transactions
+
+
+============================================================
+  1. OVERALL CASH FLOW SUMMARY
+============================================================
+python : Traceback 
+(most recent call 
+last):
+At line:1 char:1
++ python 
+cashflow_analysis.py 
+2>&1 | Out-File 
+-Encoding utf8 
+analysis_r ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Traceback    
+ (most recent call    
+ last)::String) [    
+], RemoteExceptio    n
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  File "E:\00 
+Project\THP\THP\New fo
+lder\cashflow_analysis
+.py", line 125, in 
+<module>
+    print(f"\n  
+\U0001f4c5 Year 
+{year_label} ({df_year
+['Date'].min().strftim
+e('%b %d')} - {df_year
+['Date'].max().strftim
+e('%b %d')})")
+  File "C:\Program Fil
+es\WindowsApps\PythonS
+oftwareFoundation.Pyth
+on.3.11_3.11.2544.0_x6
+4__qbz5n2kfra8p0\Lib\e
+ncodings\cp1252.py", 
+line 19, in encode
+    return codecs.char
+map_encode(input,self.
+errors,encoding_table)
+[0]
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\U0001f4c5' in 
+position 4: character 
+maps to <undefined>
